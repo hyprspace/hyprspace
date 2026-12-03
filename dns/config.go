@@ -49,6 +49,9 @@ func configureSystemdResolved(ctx context.Context, config config.Config, dnsServ
 		func() error {
 			return conn.SetLinkMulticastDNS(ctx, linkID, "no")
 		},
+		func() error {
+			return conn.SetLinkDefaultRoute(ctx, linkID, false)
+		},
 	} {
 		if err := f(); err != nil {
 			return fmt.Errorf("Failed to configure systemd-resolved: %w", err)

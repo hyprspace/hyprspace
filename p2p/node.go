@@ -218,7 +218,6 @@ func CreateNode(ctx context.Context, privateKey crypto.PrivKey, listenAddreses [
 
 	// Create DHT Subsystem
 	dhtOut, err = dht.New(
-		ctx,
 		basicHost,
 		dht.Mode(dht.ModeClient),
 		dht.BootstrapPeers(staticBootstrapPeers...),

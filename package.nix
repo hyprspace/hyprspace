@@ -22,7 +22,7 @@ buildGoModule {
 
   env.CGO_ENABLED = "0";
 
-  vendorHash = "sha256-Pkj4q5v35JWwd4OPqj3AX8QLdrjnceT+90sioK5+VvQ=";
+  vendorHash = "sha256-FU/nmWeCgcNiAKUGkm/FLP6Dy0+E+hGkYbjS8Mo6C1Y=";
 
   ldflags = [
     "-s"
